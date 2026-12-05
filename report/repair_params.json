@@ -1,0 +1,15 @@
+{
+  "kappa": 1.5,
+  "floor": 0.4,
+  "spec": "EHT-CCE|thr=adaptive|kappa=1.5|floor=0.4",
+  "within_budget": true,
+  "max_spec": "EHT-CCE|coh=max|thr=adaptive|kappa=4.0|floor=0.2",
+  "max_within_budget": true,
+  "kappa_max": 4.0,
+  "floor_max": 0.2,
+  "xround": 0.7,
+  "xround_spec": "EHT-CCE|xround=0.7",
+  "xround_within_budget": true,
+  "fp_budget": 0.02,
+  "seeds": "100-102"
+}
